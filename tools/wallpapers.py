@@ -17,6 +17,7 @@ Image.MAX_IMAGE_PIXELS = None  # 16K panoramas are larger than Pillow's default 
 UA = {"User-Agent": "Mozilla/5.0"}
 
 # (file name, post id, title). Order sets the cycling order in Omarchy.
+# "id/n" takes the n-th group of 4 strips from a post that holds several pieces.
 WALLPAPERS = [
     ("01-rings", "2098815974858281039", "Rings"),
     ("02-orbit", "2115869155530535134", "Orbit"),
@@ -28,6 +29,12 @@ WALLPAPERS = [
     ("08-other-worlds", "2116994324378349712", "One day, we'll call other worlds home"),
     ("09-are-you-there", "2120605852314816916", "Are you there?"),
     ("10-light-and-hope", "2115102152905408836", "I bring light, you bring hope"),
+    ("11-curtain", "2124985355107791056", "Curtain"),
+    ("12-awaken", "2124578574468358468", "No one knew when it would awaken"),
+    ("13-hollow", "2124254637729456286", "Hollow"),
+    ("14-where-is-time", "2123523117377294751", "Where is time? 'When' are you?"),
+    ("15-explorer", "2122791116869124387/1", "His name is Latent Space Explorer, part 1"),
+    ("16-explorer-2", "2122791116869124387/2", "His name is Latent Space Explorer, part 2"),
 ]
 W, H = 5120, 2560
 
@@ -59,7 +66,10 @@ def main():
     os.makedirs("backgrounds", exist_ok=True)
     os.makedirs("thumbnails", exist_ok=True)
     for name, post_id, title in WALLPAPERS:
+        post_id, _, n = post_id.partition("/")
         parts = strips(post_id)
+        if n:
+            parts = parts[4 * (int(n) - 1):4 * int(n)]
         check_order(parts)
         img = Image.fromarray(np.hstack(parts))
         if full:

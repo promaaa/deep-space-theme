@@ -2,7 +2,7 @@
 
 ## Wallpapers
 
-All ten wallpapers are by **Dogan Ural**
+All sixteen wallpapers are by **Dogan Ural**
 ([@doganuraldesign](https://x.com/doganuraldesign),
 [doganural.com](https://doganural.com)). The rights stay with him. The MIT
 license of this repository does not cover them.
@@ -30,9 +30,19 @@ thumbnail. Nothing else is changed.
 | `08-other-worlds` | "One day, we'll call other worlds home" | [1 Nov 2026](https://x.com/doganuraldesign/status/2116994324378349712) | 4 | 8192×4096 |
 | `09-are-you-there` | "Are you there?" | [11 Nov 2026](https://x.com/doganuraldesign/status/2120605852314816916) | 4 | 8192×4096 |
 | `10-light-and-hope` | "I bring light, you bring hope" | [27 Oct 2026](https://x.com/doganuraldesign/status/2115102152905408836) | 4 | 8192×4096 |
+| `11-curtain` | untitled | [23 Nov 2026](https://x.com/doganuraldesign/status/2124985355107791056) | 4 | 8192×4096 |
+| `12-awaken` | "No one knew when it would awaken" | [22 Nov 2026](https://x.com/doganuraldesign/status/2124578574468358468) | 4 | 8192×4096 |
+| `13-hollow` | untitled | [21 Nov 2026](https://x.com/doganuraldesign/status/2124254637729456286) | 4 | 8192×4096 |
+| `14-where-is-time` | "Where is time? 'When' are you?" | [19 Nov 2026](https://x.com/doganuraldesign/status/2123523117377294751) | 4 | 8192×4096 |
+| `15-explorer` | "His name is Latent Space Explorer", strips 1–4 | [17 Nov 2026](https://x.com/doganuraldesign/status/2122791116869124387) | 4 of 20 | 8192×4096 |
+| `16-explorer-2` | "His name is Latent Space Explorer", strips 5–8 | [17 Nov 2026](https://x.com/doganuraldesign/status/2122791116869124387) | 4 of 20 | 8192×4096 |
 
 Titles in quotes are the artist's own. "Rings", "Orbit", "Walker", "Spiral",
-"Vortex" and "Tree" in the README are only names for the untitled pieces.
+"Vortex", "Tree", "Curtain" and "Hollow" in the README are only names for the
+untitled pieces.
+
+The 17 Nov post is five pieces of four strips each. `15-explorer` and
+`16-explorer-2` are the first two. The fifth is `01-rings`.
 
 ## Palette
 
